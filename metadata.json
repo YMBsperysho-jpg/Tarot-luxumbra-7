@@ -1,0 +1,6 @@
+{
+  "name": "LUXUMBRA TAROT TRIPLE 777",
+  "description": "Lectura de tarot profesional online en tiempo real, reserva de citas, canalización de energía, péndulo, limpias, suscripción premium y pasarela de pago real e interactiva.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

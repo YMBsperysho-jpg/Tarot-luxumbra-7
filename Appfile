@@ -1,0 +1,2 @@
+app_identifier("com.luxumbra.tarot.triple7") # Tu ID de paquete de Android/iOS
+apple_id("tu-correo-apple@developer.com") # Tu Apple ID
